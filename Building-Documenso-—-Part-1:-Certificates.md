@@ -30,7 +30,7 @@ Since the cryptography behind certificates is freely available as open source yo
 
 There are Certificate Authorities (CAs) that can sell you a certificate. [^4] The service they provide is, that they validate your name (personal certificates) or your organization’s name (corporate certificate) before creating your certificate for you, just like you did in option 2. The difference is, that they are listed on the previously mentioned trust lists (e.g. Adobe’s) and thus the resulting signatures get a nice, green checkmark in Adobe Reader [^5]
 
-## 4. Becoming a Trusted Certificate Authority (CA) yourself and create your own Certificate
+## 4. Become a Trusted Certificate Authority (CA)
 
 This option is an incredibly complex endeavour, requiring a lot of effort and skill. It can be done, as there are multiple CAs around the world. Is it worth the effort? That depends a lot on what you’re trying to accomplish.
 

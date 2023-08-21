@@ -1,1 +1,1 @@
-[Star this repository](https://documen.so/github), [follow us on X](http://documen.so/x), and [join the Discord server](https://documen.so/discord) to keep up to date with all things Documenso.
+[Star this repository](https://documen.so/github), [follow us on X](https://documen.so/x), and [join the Discord server](https://documen.so/discord) to keep up to date with all things Documenso.

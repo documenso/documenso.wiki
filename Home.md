@@ -4,6 +4,12 @@ Hello, world!
 
 **We're building an open-source alternative to DocuSign.**
 
+## Quick links
+
+- [The Documenso Manifest](https://github.com/documenso/documenso/wiki/The-Documenso-Manifest)
+- [Why we're doing a rewrite](https://github.com/documenso/documenso/wiki/Why-we're-doing-a-rewrite)
+- [Preview the next Documenso](https://github.com/documenso/documenso/wiki/Preview-the-next-Documenso)
+
 ## Want to contribute?
 
 That's awesome! Start by reading the [contribution guidelines](https://github.com/documenso/documenso/blob/main/CONTRIBUTING.md). 

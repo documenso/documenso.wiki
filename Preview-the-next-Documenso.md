@@ -16,7 +16,7 @@ We improved the overall look and feel by making it more elegant and appropriatel
 
 We paid particular attention to the moment of signing, which should be celebrated.
 
-## Kicking off a new phase of collaboration
+## Kicking off a new phase
 
 This preview also is the kickoff for a new phase of how we collaborate with the community.
 

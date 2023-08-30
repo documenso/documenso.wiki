@@ -12,6 +12,6 @@ Hello, world!
 
 ## Want to contribute?
 
-That's awesome! Start by reading the [contribution guidelines](https://github.com/documenso/documenso/blob/main/CONTRIBUTING.md). 
+That's awesome! [Leave us a star](https://github.com/documenso/documenso/wiki) and start reading the [contribution guidelines](https://github.com/documenso/documenso/blob/main/CONTRIBUTING.md). 
 
 Enjoy!

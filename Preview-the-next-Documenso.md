@@ -1,4 +1,4 @@
-> Originally published on [documenso.com](https://documenso.com/blog/next)
+> Originally published on [documenso.com](https://documenso.com/blog/next), by [@eltimuro](https://github.com/eltimuro)
 
 Since we launched [Documenso 0.9 on Product Hunt](https://producthunt.com/products/documenso#documenso) last May, the team's been hard at work behind the scenes to ramp up development and design to deliver an excellent next version.
 

@@ -1,4 +1,4 @@
-> Originally published on [documenso.com](https://documenso.com/blog/switching-from-slack-to-discord)
+> Originally published on [documenso.com](https://documenso.com/blog/switching-from-slack-to-discord), by [@fmerian](https://github.com/fmerian)
 
 We’re switching to Discord.
 

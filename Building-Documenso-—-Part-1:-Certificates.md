@@ -1,4 +1,4 @@
-> Originally published on [documenso.com](https://documenso.com/blog/building-documenso-pt1)
+> Originally published on [documenso.com](https://documenso.com/blog/building-documenso-pt1), by [@eltimuro](https://github.com/eltimuro)
 
 ```
 Disclaimer: I’m not a lawyer and this isn’t legal advice. We plan to publish a much more specific framework on the topic of signature validity.

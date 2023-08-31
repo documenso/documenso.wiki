@@ -1,4 +1,4 @@
-> Originally published on [documenso.com](https://documenso.com/blog/manifest)
+> Originally published on [documenso.com](https://documenso.com/blog/manifest), by [@eltimuro](https://github.com/eltimuro)
 
 Signing documents is a fundamental building block of private, economic, and government interactions. Access to easy and secure signing to participate in society should therefore be a fundamental right for everyone. The technology to enable this should be accessible and widespread.
 

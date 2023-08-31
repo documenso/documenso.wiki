@@ -1,4 +1,4 @@
-> Originally published on [documenso.com](https://documenso.com/blog/why-were-doing-a-rewrite)
+> Originally published on [documenso.com](https://documenso.com/blog/why-were-doing-a-rewrite), by [@mythie](https://github.com/mythie)
 
 ## TL,DR
 

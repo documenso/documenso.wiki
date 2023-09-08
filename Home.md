@@ -9,6 +9,7 @@ Hello, world!
 - [The Documenso Manifest](https://github.com/documenso/documenso/wiki/The-Documenso-Manifest)
 - [Why we're doing a rewrite](https://github.com/documenso/documenso/wiki/Why-we're-doing-a-rewrite)
 - [Preview the next Documenso](https://github.com/documenso/documenso/wiki/Preview-the-next-Documenso)
+- [How to deploy Documenso with Supabase, Resend, and Vercel](https://github.com/documenso/documenso/wiki/Deploying-Documenso-with-Supabase-and-Vercel)
 
 ## Want to contribute?
 

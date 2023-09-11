@@ -1,4 +1,4 @@
-> by [@dephraiim](https://github.com/dephraiim)
+> Originally published on [dev.to](https://dev.to/documenso/deploying-documenso-with-vercel-supabase-and-resend-foi), by [@dephraiim](https://github.com/dephraiim)
 
 In this article, we'll walk you through how to deploy and self-host Documenso using Vercel, Supabase, and Resend. 
 
